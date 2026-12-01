@@ -38,7 +38,7 @@
 | [🎬 Catálogo de Filmes](https://github.com/JMGatsDev/Catalogo-de-Filmes) | Filmes do TMDB com busca, filtro por gênero, login Google e favoritos | GetX · Firebase |
 | [💈 DW Barbershop](https://github.com/JMGatsDev/dw_barbershop) | Gestão de barbearia: equipe, agenda e agendamento de clientes | Riverpod · MVVM · Dio |
 | [⏱️ Job Timer](https://github.com/JMGatsDev/timer) | Controle de horas por projeto com gráficos e dados offline | Modular · Bloc · Isar |
-| [🍔 Vakinha Burger](https://github.com/JMGatsDev/vakinha_app) | Delivery de hambúrgueres com sacola e refresh token | Bloc · Provider · Dio |
+| [🍔 Vakinha Burger](https://github.com/JMGatsDev/vakinha_app) | Delivery de hambúrgueres com cardápio, detalhe do produto e sacola | Cubit · Provider · Dio |
 | [🌐 Este portfólio](https://github.com/JMGatsDev/JMGatsDev.github.io) | Meu site pessoal, feito em Flutter Web | Flutter Web · GitHub Actions |
 
 ---
